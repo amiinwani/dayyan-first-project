@@ -1,0 +1,31 @@
+# Copy this file to .env and fill in your actual values
+
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+FRONTEND_URL=http://localhost:3000
+
+# Database
+MONGO_URI=mongodb://localhost:27017/graveai
+# OR for MongoDB Atlas:
+# MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/graveai?retryWrites=true&w=majority
+
+# JWT Secret (generate a strong secret key)
+JWT_SECRET=your_super_secret_jwt_key_here_replace_with_long_random_string
+
+# Session Secret (generate a strong secret key)  
+SESSION_SECRET=your_super_secret_session_key_here_replace_with_long_random_string
+
+# Google OAuth (optional - get from Google Cloud Console)
+GOOGLE_CLIENT_ID=your_google_client_id_here
+GOOGLE_CLIENT_SECRET=your_google_client_secret_here
+GOOGLE_CALLBACK_URL=http://localhost:5000/api/auth/google/callback
+
+# Instructions:
+# 1. Copy this file to .env: cp env-example.txt .env
+# 2. Fill in all the values above with your actual credentials
+# 3. For Google OAuth: Create a project at https://console.cloud.google.com/
+#    - Enable Google+ API
+#    - Create OAuth 2.0 credentials
+#    - Add authorized redirect URI: http://localhost:5000/api/auth/google/callback
+# 4. Make sure MongoDB is running (locally or Atlas)
